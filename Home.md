@@ -20,6 +20,8 @@ De use-case voor deze functionaliteit is, dat er een methode nodig was om een ni
 ```
 Achter de knop van "Toevoegen" zit mijn gedeelte van code verborgen in de applicatie. Want de forum moest voorkomen in de vorm van een pop-up in overleg met de team waar ik deel van was.
 ![Popup](https://i.postimg.cc/50LD7RTk/Schermafbeelding-2023-12-17-210348.png)
+
+![Popup geactiveerd](https://i.postimg.cc/FzH0KcFN/Schermafbeelding-2023-12-23-224732.png)
 ```HTML
 <h2 mat-dialog-title>Afval Toevoegen</h2>
 <form (ngSubmit)="onSubmit()" [formGroup]="inputData">
@@ -49,7 +51,8 @@ Achter de knop van "Toevoegen" zit mijn gedeelte van code verborgen in de applic
   </mat-dialog-actions>
 </form>
 ```
-Een voorbeeld van een Formcontrol binnen de FormGroup van binnen de gehele toevoegingsforum. 
+Een voorbeeld van een Formcontrol binnen de FormGroup van binnen de gehele toevoegingsforum. Er zijn Validators aan toegevoegd om te voorkomen dat er van alles wordt ingevuld dat niet overeenkomt met wat de entiteiten accepteren. Ook zijn er error velden geplaatst om de gebruiker te informeren wat niet kan.
+![Errorfields](https://i.postimg.cc/KjPknhxG/Schermafbeelding-2023-12-22-183235.png)
 ``` HTML
 <mat-grid-tile colspan="1">
   <mat-form-field>
@@ -62,6 +65,9 @@ Een voorbeeld van een Formcontrol binnen de FormGroup van binnen de gehele toevo
   </mat-form-field>
 </mat-grid-tile>
 ```
+Pas als alles valid is, dan mag deze informatie verstuurd worden naar de Back-end en kan de gebruiker de "Confirm" knop klikken.
+![Valid Forum](https://i.postimg.cc/Y21XC4YF/Schermafbeelding-2023-12-22-184325.png)
+
 Eerst moesten alle klanten worden opgehaald worden waarvan al een bestelling is uitgevoerd. Echter moest dit gemockt worden, doordat er geen andere applicatie van het bedrijf beschikbaar was om dit voor de team te regelen.
 ```Typescript
 // Haalt alle klanten op in de database die bestellingen heeft.
