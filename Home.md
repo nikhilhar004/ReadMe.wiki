@@ -123,8 +123,31 @@ Het proces als de data binnen de forum valid is en vervolgens alles door de mede
 # De Technische Unie
 Een elektronica winkel dat hulp nodig had bij het organiseren van de verlofdagen die werden gepland in een excel bestand. Echter vond het bedrijf deze aanpak onhandig en was er veel moeite in het goed bekijken of schema's van managers en medewerkers overlappen of niet. Het bedrijf vroeg voor een applicatie dat verlofaanvragen kon aanmaken en het doorleveren aan de managers binnen een bepaalde sectie. Vervolgens mogen de medewerkers alleen binnen hun eigen team alleen geaccepteerde verlofdagen zien, zonder dat andere teams het kunnen.
 
+De onderstaande screenshot is een voorbeeld gemaakt uit pure HTML en CSS, voordat het project verder in productie werd genomen in Angular.
+![Html concept](https://i.postimg.cc/Sxc4mJ6x/Schermafbeelding-2023-04-21-194824.png)
+
 ## VerlofKalenderpagina
 De use-case voor deze scenario is het maken van een verlofkalender dat op basis van wie is ingelogd, vertoont wie er wanneer verlof heeft per dag in een weekkalender. Als een medewerker is ingelogd, mag die alleen de verlofdagen van zijn team zien. Maar de managers horen alle teams te kunnen zien. De kalender hoort één week in het verleden en in de toekomst kunnen navigeren. Uiteindelijk moest er de mogelijkheid zijn voor het terug navigeren naar de huidige week.
+
+In deze applicatie kan een normale gebruiker niet al te veel zien behalve de originele kalender en een verlofverzoek versturen.
+![Employee](https://i.postimg.cc/qqMVrzgY/Schermafbeelding-2023-12-25-224508.png)
+
+Pas als er is ingelogd als een admin krijgt de gebruiker de extra menu opties te zien voor het aanmaken van entiteiten.
+Voordat de applicatie iets in de kalender te verwerken horen er een paar medewerkers, teams en chapters klaar te staan voor gebruik. 
+![Medewerker Toevoegen](https://i.postimg.cc/5NdNhmmQ/Schermafbeelding-2023-12-25-222755.png)
+![Team Toevoegen](https://i.postimg.cc/yNWY06K0/Schermafbeelding-2023-12-25-222832.png)
+
+Pas nadat een verlofverzoek van een medewerker is geaccepteerd, dan wordt het aangegeven binnen de kalender voor de periode waar het is aangegeven.
+![Verlofverzoek](https://i.postimg.cc/ZYdVSt3Y/Schermafbeelding-2023-12-25-191907.png)
+
+Daarnaast hebben alleen de admins toegang tot het accepteren van verlofverzoeken die worden verstuurd door medewerkers.
+![VerlofAccepteren](https://i.postimg.cc/Yqy9fVng/Schermafbeelding-2023-12-25-192027.png)
+
+De onderstaande screenshots zijn gemaakt om 17-12-2023, de dagen die geweest zijn horen automatisch donkergroen en grijze vlakken te hebben. Daarna moest de dagen in de toekomst lightgroen zijn om aan te geven dat ze nog aankomen. En uiteindelijk de huidige dag dat juist scherp geel en verschillend is in vergelijking met de dagen in de toekomst en verleden.
+![Forum1](https://i.postimg.cc/9QBf3Z4C/Schermafbeelding-2023-12-17-230249.png)
+![Forum2](https://i.postimg.cc/13WZcHnn/Schermafbeelding-2023-12-17-230228.png)
+![Forum3](https://i.postimg.cc/C542MhbB/Schermafbeelding-2023-12-17-230327.png)
+
 ``` HTML
 <div class="main-container d-flex">
   <div class="container shadow-lg">
