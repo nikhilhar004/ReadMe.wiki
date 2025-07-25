@@ -1,5 +1,5 @@
 # ReadMe
-Paar exemplaren van code binnen privé repositories van Hogeschool Leiden.
+Paar exemplaren van code binnen privé repositories van Hogeschool Leiden en opdrachten voor specifieke bedrijven.
 
 # Atelier van der Lelie
 Samen met een groep van studenten moest ik als een team een applicatie maken voor het bedrijf Atelier van der Lelie. De algemene opdracht was een applicatie te maken dat kon helpen met de onderhoud en beheer van een oude netwerk van deze organisatie. In deze organisatie wordt textiel en maatwerk producten maken van ondermaten, echter levert dit restanten op die aan opdrachtgevers van deze organisatie wordt geleverd. Meestal wilden een kleine percentage van deze opdrachtgevers de restanten terug krijgen. Het organiseren van de restanten en bepalen of de opdrachtgevers deze restanten terug willen krijgen, het bedrijf vroeg voor een applicatie die daarmee kon helpen aan de team.
