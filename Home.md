@@ -355,3 +355,77 @@ De onderstaande method is bedoeld voor het oppakken van de eerder vertoonde lege
   }
 }
 ```
+# Technolab Leiden
+Een bedrijf dat focus legt op educatie over natuur, techniek op een duurzame methode aan leerlingen tussen het elementair en voortgezet onderwijs. de opdrachtgever was geïnteresseerd om een vergelijkbaar project te ontwikkelen voor het bedrijf dat is gebonden aan hologram projectie en AI.
+
+## AI Hologram Prototype
+Hierna had eigenaar van het bedrijf had een speciale stage opdracht opgezet met Hogeschool Leiden, om voor een duo van twee hbo-studenten een prototype te laten creëren voor de medewerkers van het bedrijf en leerlingen waaraan les wordt gegeven. Het was vereist om hologram projectie toe te passen en gebonden te zijn aan 3D model generatie. Uit voorkeur hadden ik en mijn andere teamlid gewerkt om binnen het project de programmeertalen: GO en Python toe te passen. GO voor het snel verwerken van opdrachten in de Back-end en vervolgens Python dat gebonden zou zijn met een Touchscreen van het prototype. Sinds dit het eerste groep van AI Hologram project was, zou het bedrijf in de toekomst een andere groep van studenten erop sturen voor verbeteringen/verwerken van nieuwe functies.
+Mijn taak binnen het project was om m.b.v. Python voornamelijk de UI van de Touchscreen organiseren en het te koppelen aan het bedrijfsstijl. Vervolgens kwam er ook om verzoeken door te sturen naar een losstaande closed-source service om een 3d model te genereren. Dit project in vergelijking tot de anderen was aan gedockerized voor het gemak van builden, serven en ontwikkelen van het uiteindelijke project. 
+
+Voorbeelden van de Touchscreen UI:
+![TouchscreenHome](https://i.postimg.cc/wjVK88Cx/Schermafbeelding-2025-07-02-133600.png)
+![TouchscreenBuild](https://i.postimg.cc/zGDthLQ5/Schermafbeelding-2025-07-02-133634.png)
+![TouchscreenSettings](https://i.postimg.cc/W4h59BjH/Schermafbeelding-2025-07-02-133722.png)
+
+Ook een voorbeeld van het prototype voor het einde van de stage:
+![ProjectorNTouchscreen](https://i.postimg.cc/6qJ4vmBS/Afbeelding1.png)
+
+Voor de UI werd NiceGUI als library voor dit project toegepast, het genereerde HTML uit Python code en het kon goed gekoppeld worden aan AI modellen.
+
+De tweede afbeelding van de Touchscreen UI:
+```
+@ui.page("/build")
+def build_page():
+    with theme.frame("pages.build"):
+        generation_prompt = (
+            ui.textarea(
+                label=translate("textareas.generation.label"),
+                placeholder=translate("textareas.generation.placeholder"),
+                value="",
+            )
+            .classes(
+                "w-3/5 h-1/4 px-3 mt-8 mb-4 place-content-center m-auto border-2 border-[#44205F] rounded-xl"
+            )
+            .props(
+                "clearable maxlength=600"
+            )
+        )
+
+        ui.button(
+            translate("buttons.submit"),
+            on_click=lambda: submit_and_run(generation_prompt.value),
+        ).classes(
+            "place-content-center grid col-start-2 col-end-12 m-auto p-8 rounded-xl"
+        ).props(
+            "fab color=accent"
+        )
+
+        menu("build")
+        fullscreen_button()
+```
+Binnen NiceGUI worden Tailwind classes toegepast voor het plaatsen van en aanpassen van CSS elementen, dit was gebruikt voor het plaatsen van elementen die niet afhankelijk waren van de scherm resolutie en het bedrijfsstijl verwerken. Daarnaast wordt wat er binnen de textarea terecht komt, verstuurd naar de closed-source service. Vervolgens staat binnen de frame dat de kern-pagina elementen vertoont dat op elk pagina voorkomt: titel tekst, de navbar en footer. 
+
+Dan een voorbeeld van de navbar als custom-element:
+```
+def menu(page: str) -> None:
+    with ui.element("q-fab").props("icon=navigation color=accent"):
+        with ui.link("", "/").props("fab color=accent"):
+            ui.button(
+                icon="home", on_click=lambda: ui.notify(translate("buttons.home"))
+            ).props("fab color=accent")
+        ui.button(
+            icon="mic", on_click=lambda: ui.notify(translate("buttons.microphone"))
+        ).props("fab color=accent")
+        if page != "build":
+            with ui.link("", "/build").props("fab color=accent"):
+                ui.button(
+                    icon="build", on_click=lambda: ui.notify(translate("buttons.build"))
+                ).props("fab color=accent")
+        if page != "settings":
+            with ui.link("", "/settings").props("fab color=accent"):
+                ui.button(
+                    icon="settings",
+                    on_click=lambda: ui.notify(translate("buttons.settings")),
+                ).props("fab color=accent")
+```
+Voor meerdere gedeeltes van de code, is er een 'translate' method te zien. Dit komt dankzij de toepassing van i18n in het project. Voor gemak van internationale taal onderhoud, zijn er individuele json bestanden voor elk taal dat dit project ondersteunt aan elk element die het nodig heeft. 
