@@ -356,7 +356,7 @@ De onderstaande method is bedoeld voor het oppakken van de eerder vertoonde lege
 }
 ```
 # Technolab Leiden
-Een organisatie die zich richt op educatie over natuur en techniek op een duurzame manier, voor leerlingen in het primair en voortgezet onderwijs. De opdrachtgever was geïnteresseerd in het ontwikkelen van een vergelijkbaar project binnen het bedrijf, gericht op hologramprojectie en kunstmatige intelligentie (AI).
+Een organisatie die zich richt op educatie over natuur en techniek op een duurzame manier, voor leerlingen tussen het primair en voortgezet onderwijs. De opdrachtgever was geïnteresseerd in het ontwikkelen van een vergelijkbaar project binnen het bedrijf, gericht op hologramprojectie en kunstmatige intelligentie (AI).
 
 ## AI Hologram Prototype
 Daarom had de eigenaar van het bedrijf een speciale stageopdracht opgezet in samenwerking met Hogeschool Leiden. Twee hbo-studenten kregen de opdracht om een prototype te ontwikkelen voor de medewerkers van het bedrijf en de leerlingen die les zouden krijgen. Het was vereist om gebruik te maken van hologramprojectie, gecombineerd met 3D-modelgeneratie.
