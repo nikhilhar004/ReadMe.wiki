@@ -356,10 +356,11 @@ De onderstaande method is bedoeld voor het oppakken van de eerder vertoonde lege
 }
 ```
 # Technolab Leiden
-Een bedrijf dat focus legt op educatie over natuur, techniek op een duurzame methode aan leerlingen tussen het elementair en voortgezet onderwijs. de opdrachtgever was geïnteresseerd om een vergelijkbaar project te ontwikkelen voor het bedrijf dat is gebonden aan hologram projectie en AI.
+Een organisatie die zich richt op educatie over natuur en techniek op een duurzame manier, voor leerlingen in het primair en voortgezet onderwijs. De opdrachtgever was geïnteresseerd in het ontwikkelen van een vergelijkbaar project binnen het bedrijf, gericht op hologramprojectie en kunstmatige intelligentie (AI).
 
 ## AI Hologram Prototype
-Hierna had eigenaar van het bedrijf had een speciale stage opdracht opgezet met Hogeschool Leiden, om voor een duo van twee hbo-studenten een prototype te laten creëren voor de medewerkers van het bedrijf en leerlingen waaraan les wordt gegeven. Het was vereist om hologram projectie toe te passen en gebonden te zijn aan 3D model generatie. Uit voorkeur hadden ik en mijn andere teamlid gewerkt om binnen het project de programmeertalen: GO en Python toe te passen. GO voor het snel verwerken van opdrachten in de Back-end en vervolgens Python dat gebonden zou zijn met een Touchscreen van het prototype. Sinds dit het eerste groep van AI Hologram project was, zou het bedrijf in de toekomst een andere groep van studenten erop sturen voor verbeteringen/verwerken van nieuwe functies.
+Daarom had de eigenaar van het bedrijf een speciale stageopdracht opgezet in samenwerking met Hogeschool Leiden. Twee hbo-studenten kregen de opdracht om een prototype te ontwikkelen voor de medewerkers van het bedrijf en de leerlingen die les zouden krijgen. Het was vereist om gebruik te maken van hologramprojectie, gecombineerd met 3D-modelgeneratie.
+Mijn teamgenoot en ik kozen ervoor om in het project de programmeertalen Go en Python toe te passen: Go voor snelle verwerking van back-endtaken, en Python om het touchscreen van het prototype aan te sturen. Sinds dit het eerste groep van AI Hologram project was, zou het bedrijf in de toekomst een andere groep van studenten erop sturen voor verbeteringen/verwerken van nieuwe functies.
 Mijn taak binnen het project was om m.b.v. Python voornamelijk de UI van de Touchscreen organiseren en het te koppelen aan het bedrijfsstijl. Vervolgens kwam er ook om verzoeken door te sturen naar een losstaande closed-source service om een 3d model te genereren. Dit project in vergelijking tot de anderen was aan gedockerized voor het gemak van builden, serven en ontwikkelen van het uiteindelijke project. 
 
 Voorbeelden van de Touchscreen UI:
